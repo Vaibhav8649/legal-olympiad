@@ -48,9 +48,7 @@ export default function ProfessionalDashboard() {
               >
                 About the Exam
               </button>
-              <button className="px-5 py-2 bg-yellow-500 text-black rounded-md hover:bg-yellow-600 transition">
-                Pay
-              </button>
+              
             </div>
           </div>
         </section>

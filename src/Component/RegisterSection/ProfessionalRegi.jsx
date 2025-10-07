@@ -588,6 +588,7 @@ const isRegistered = localStorage.getItem("isRegistered");
             </label>
             <input
               type="text"
+              autoComplete="off"
               value={formData.name || ""}
               onChange={(e) => {
                 const value = e.target.value;
@@ -614,6 +615,7 @@ const isRegistered = localStorage.getItem("isRegistered");
             </label>
             <input
               type="email"
+              autoComplete="off"
               value={formData.email || ""}
               onChange={(e) => updateField("email", e.target.value)}
               placeholder="Email"

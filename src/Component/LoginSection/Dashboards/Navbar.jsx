@@ -3,13 +3,16 @@ import { useNavigate } from "react-router-dom";
 import { apiGet } from "../../../Config/ApiService/ApiService";
 import ENDPOINTS from "../../../Config/Endpoints";
 import { FormContext } from "../../../Context/FormContext";
+import { IoMdContact } from "react-icons/io";
+
 
 export default function Navbar() {
   const [showDropdown, setShowDropdown] = useState(false);
   const [profile, setProfile] = useState(null);
   const navigate = useNavigate();
 
-  const { userType, setUserType } = useContext(FormContext);
+  const {  userType,
+        setUserType,setFormData} = useContext(FormContext);
 
   useEffect(() => {
     if (userType && userType !== "Admin") {
@@ -54,7 +57,9 @@ export default function Navbar() {
     }
     setProfile(null);
     setUserType("Student");
+    setFormData("");
     navigate("/");
+
   };
 
   return (
@@ -79,21 +84,23 @@ export default function Navbar() {
             <span className="text-gray-700">
               {userType === "Admin" ? "Admin" : profile?.user?.name || "Loading..."}
             </span>
-            <img
+            {/* <img
               src="/Logosection/profile.png"
               alt="profile"
               className="h-8 w-8 rounded-full"
-            />
+            /> */}
+            <IoMdContact size={30}/>
           </div>
 
         {showDropdown && (
   <div className="absolute right-0 mt-2 w-60 bg-white rounded-lg shadow-lg z-50 py-3 px-4 text-left">
     <div className="flex items-center space-x-3 mb-3">
-      <img
+      {/* <img
         src="/Logosection/profile.png"
         alt="profile"
         className="h-10 w-10 rounded-full"
-      />
+      /> */}
+      <IoMdContact size={30}/>
       <div>
         <p className="font-semibold text-gray-800">
           {userType === "Admin" ? "Admin" : profile?.user?.name || "Loading..."}

@@ -14,13 +14,15 @@ import StudentDashboard from "./Component/LoginSection/Dashboards/StudentDashboa
 import Our_publication_Cards from "./Component/LoginSection/Stdhomecards/Our_publication_Cards";
 import OurPublication from "./Component/LoginSection/Stdhomecards/OurPublication";
 import Stdpodcast from "./Component/LoginSection/Stdhomecards/Stdpodcast";
+import StudentSinglePay from "./Component/LoginSection/Dashboards/StudentPay/StudentSinglePay";
+
 
 import ProfessionalDashboard from "./Component/LoginSection/Dashboards/ProfessionalDashboard";
 import CollegeDashboard from "./Component/LoginSection/Dashboards/CollegeDashboard";
 
 import WhylegalO from "./Component/LoginSection/Dashboards/WhylegalO";
 import AboutExam from "./Component/LoginSection/Stdhomecards/AboutExam";
-import EditProfile from "./Component/LoginSection/Dashboards/EditeProfile";
+import EditProfile from "./Component/LoginSection/Dashboards/EditeProfile/EditeProfile";
 
 import DashboardLayout from "./Component/LoginSection/Dashboards/DashboardLayout";
 
@@ -59,6 +61,7 @@ function App() {
         
         <Route element={<DashboardLayout />}>
           <Route path="/dashboard/student" element={<StudentDashboard />} />
+          <Route path="/student/single/pay" element={<StudentSinglePay />} />
          <Route path="/ourpublicationcards" element={<Our_publication_Cards />} /> 
           <Route path="/stdpodcast" element={<Stdpodcast />} />
           <Route path="/stdourpublication" element={<OurPublication />} />

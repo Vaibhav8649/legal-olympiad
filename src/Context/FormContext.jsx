@@ -66,6 +66,7 @@ const [showPopup, setShowPopup] = useState(null);
         userType,
         setUserType,
         formData,
+        setFormData,
         updateField,
         errors,
         setFieldError,

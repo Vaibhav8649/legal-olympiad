@@ -6,7 +6,7 @@ export default function OurPublication() {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-white py-10 px-4 md:px-8 lg:px-16 flex justify-center items-start">
+    <div className="min-h-screen bg-amber-100 py-10 px-4 md:px-8 lg:px-16 flex justify-center items-start">
       {/* Back Arrow Button */}
       <button
         onClick={() => navigate(-1)}
@@ -17,7 +17,7 @@ export default function OurPublication() {
       </button>
 
       <div className="w-full max-w-5xl bg-white shadow-xl rounded-xl p-8 md:p-12 space-y-6">
-        <h1 className="text-3xl font-bold text-center text-gray-800 mb-6">Our Publication</h1>
+        <h1 className="text-3xl font-bold text-center text-gray-800 mb-6">Our Publications</h1>
 
         {/* INTRODUCTION */}
         <div className="space-y-6 text-justify text-gray-800">
@@ -32,7 +32,7 @@ export default function OurPublication() {
           </p>
 
           <p>
-            A key aspect of the DPDP Act is the doctrine of instrumentality, which expands the definition of "State" under Section 2(zb) to include entities under Article 12 of the Constitution—governments and their associated bodies. This concept, developed through cases like Ajay Hasia v. Khalid Mujib (1981), evaluates control, funding, and public function to determine if a body acts as a State entity. In the context of the act, State governments are considered Data Fiduciaries (Section 2(i)), subject to obligations like consent (Section 6) and data minimization but with exemptions for legitimate uses (Section 7), such as providing subsidies or conducting law enforcement.
+            A key aspect of the DPDP Act is the doctrine of instrumentality, which expands the definition of "State" under Section 2(zb) to include entities under Article 12 of the Constitution  governments and their associated bodies. This concept, developed through cases like Ajay Hasia v. Khalid Mujib (1981), evaluates control, funding, and public function to determine if a body acts as a State entity. In the context of the act, State governments are considered Data Fiduciaries (Section 2(i)), subject to obligations like consent (Section 6) and data minimization but with exemptions for legitimate uses (Section 7), such as providing subsidies or conducting law enforcement.
           </p>
 
           <p>
@@ -53,7 +53,7 @@ export default function OurPublication() {
           </p>
 
           <p>
-            DPDP, focused on digital personal data (Section 2(n)), is similar to GDPR's Article 5(1)(b), limiting processing to specified purposes, as seen in the ECJ's VS v Inspektor (Case C-180/21, 2022) decision, which stated that using data for criminal investigation and then for prosecution constitutes "further processing" under Directive 2016/680, requiring necessity and proportionality—principles also reflected in DPDP's Section 4(2).
+            DPDP, focused on digital personal data (Section 2(n)), is similar to GDPR's Article 5(1)(b), limiting processing to specified purposes, as seen in the ECJ's VS v Inspektor (Case C-180/21, 2022) decision, which stated that using data for criminal investigation and then for prosecution constitutes "further processing" under Directive 2016/680, requiring necessity and proportionality  principles also reflected in DPDP's Section 4(2).
           </p>
 
           <p>

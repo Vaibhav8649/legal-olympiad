@@ -11,7 +11,7 @@ export default function Our_publication_Cards() {
     };
 
     return (
-        <div className="min-h-screen bg-gray-100 py-16 px-4 md:px-10">
+        <div className="min-h-screen bg-amber-100 py-16 px-4 md:px-10">
             {/* Back Arrow Button */}
             <button
                 onClick={() => navigate(-1)}
@@ -43,7 +43,7 @@ export default function Our_publication_Cards() {
                     className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group transform hover:-translate-y-1"
                 >
                     <img
-                        src="/Logosection/demo1.png"
+                        src="/Logosection/pd2.jpeg"
                         alt="Data Privacy"
                         className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300"
                     />
@@ -63,7 +63,7 @@ export default function Our_publication_Cards() {
                     className="cursor-pointer bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 group transform hover:-translate-y-1"
                 >
                     <img
-                        src="/Logosection/demo1.png"
+                        src="/Logosection/pd1.jpeg"
                         alt="Children's Data"
                         className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300"
                     />
